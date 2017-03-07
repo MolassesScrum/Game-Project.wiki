@@ -1,1 +1,1 @@
-![The Squad](file:///Users/robert.peri/Downloads/DSCF6606%202.jpg)
+![](https://postimg.org/image/9rrgnma4d/)
