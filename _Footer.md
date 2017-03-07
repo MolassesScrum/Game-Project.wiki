@@ -1,1 +1,1 @@
-This is us.
+This is the team (Robert Peri, Ansh Kuckreja, Andrew Downing (absent at the time), Danjiro Turner).
