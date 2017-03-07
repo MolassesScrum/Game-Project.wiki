@@ -1,1 +1,1 @@
-This is the team (Robert Peri, Ansh Kuckreja, Andrew Downing (absent at the time of photo but brilliantly photoshopped), Danjiro Turner).
+The team: Robert Peri, Ansh Kuckreja, Andrew Downing (absent at the time of photo but brilliantly photoshopped), Danjiro Turner.
