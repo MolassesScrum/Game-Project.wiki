@@ -5,3 +5,9 @@ _**User Stories**_
 2) When I press a play button, I want to have the game screen pop up, so I can start playing my game.
 
 3) When I press the arrow keys, I want to be able to move my sprite in that respective direction, so I can see my sprite move on the screen.
+
+4) When I open the game, I want audio to be playing, to have a better ambiance.
+
+5) When I move in each direction, I want a different sound effect to play, to add to the user's experience.
+
+6) When I end a game, I want it to record my high score, so I can see my best run.
