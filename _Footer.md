@@ -1,1 +1,1 @@
-The team: Robert Peri - ScrumMaster, Ansh Kuckreja - Product Owner, Andrew Downing (absent at the time of photo but brilliantly photoshopped) - Coder/Developer, Danjiro Turner - Coder/Developer/Tester.
+The team: Robert Peri - ScrumMaster, Ansh Kuckreja - Product Owner, Andrew Downing (absent at the time of photo but brilliantly photoshopped) - Release Manager, Danjiro Turner - Coder/Developer/Tester.
