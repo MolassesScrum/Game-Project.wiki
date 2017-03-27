@@ -1,0 +1,1 @@
+In this meeting we discussed what we wanted to get done in this class. This included combining all of our different documents and bits of code into one game. This would allow us to get a splash screen with a starting button as well as our game inside it. We also aimed to get movement working and if we had time try to get collision detection.
