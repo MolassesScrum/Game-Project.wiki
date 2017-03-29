@@ -11,3 +11,7 @@ _**User Stories**_
 5) When I move in each direction, I want a different sound effect to play, to add to the user's experience.
 
 6) When I end a game, I want it to record my high score, so I can see my best run.
+
+7) I want there to be collision detection between two of the objects on the screen.
+
+8) I want there to be different background music for the splash screen and for the game.
