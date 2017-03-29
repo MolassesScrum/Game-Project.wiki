@@ -1,6 +1,6 @@
 Welcome to the Game-Project!
 
-This is an awesome video game! Don't miss the release!
+Hope you enjoy our javascript game. Share the fun with your friends!
 
 Game-Project team.
 
